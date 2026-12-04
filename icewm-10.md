@@ -276,7 +276,7 @@ The following settings can be set to value 1 (enabled) or value 0 (disabled).
 
 - `ShapesProtectClientWindow = 1`
 
-  Don't cut client windows by shapes set trough frame corner pixmap.
+  Don't cut client windows by shapes set through frame corner pixmap.
 
 - `DoubleBuffer = 1`
 

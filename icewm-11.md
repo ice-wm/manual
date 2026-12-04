@@ -219,7 +219,7 @@ The following settings can be set to a string value.
 
   Name of the label font.
 
-When IceWM is configured with `--enable-xfreetype`, only the settings with "Xft" suffix will be used. They specifiy the font name in fontconfig format:
+When IceWM is configured with `--enable-xfreetype`, only the settings with "Xft" suffix will be used. They specify the font name in fontconfig format:
 
     MenuFontNameXft="sans-serif:size=12:bold"
 
@@ -444,7 +444,7 @@ Colors
 
 - `ColorQuickSwitchActive = ""`
 
-  Rectangle arround the active icon in the quick switch window.
+  Rectangle around the active icon in the quick switch window.
 
 - `ColorDefaultTaskBar = "rgb:C0/C0/C0"`
 
